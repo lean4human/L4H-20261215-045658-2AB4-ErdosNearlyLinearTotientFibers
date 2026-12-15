@@ -15,14 +15,14 @@
       "state": "preparing",
       "target_digest": "8d2292470f91e4c65451d7c1dd17e60e35dd7c56bd6714a280d4aa182a1d584f",
       "source": {
-        "revision": "cc80e6ceb19a20b3223208d1b92a1c5e02fd12a2",
+        "revision": "6fdfe37fecb44654203d25638a39b5dcc7218cd0",
         "path": "README.md",
-        "sha256": "5e79020829fcdffcb84568bd13e1ead600c9cc0b30b5ebcda9902e33eebc9302",
+        "sha256": "296828f53dd1867157b6258425642660aae41aaf48853124424402b2af290d0f",
         "authors": [
           "Paul Erdős"
         ],
         "locator": "Erdős, Remarks on some problems in number theory, Section III, printed p. 201, paragraph beginning with the definition of the totient fiber size.",
-        "prior_credit": "Paul Erdős posed the conjecture in the cited source. OpenAI proved the entire statement in Theorem 1.1 of its September 2026 paper and supplied a Lean proof of the same theorem."
+        "prior_credit": "Paul Erdős posed the conjecture. OpenAI proved the mathematical theorem. Yao Xu authored and maintained the cited Lean formalization project, with Lean code written with the assistance of AI coding agents."
       },
       "reading": {
         "en": {
