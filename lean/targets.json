@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "8d2292470f91e4c65451d7c1dd17e60e35dd7c56bd6714a280d4aa182a1d584f",
-      "source": {
-        "revision": "6fdfe37fecb44654203d25638a39b5dcc7218cd0",
-        "path": "README.md",
-        "sha256": "296828f53dd1867157b6258425642660aae41aaf48853124424402b2af290d0f",
-        "authors": [
-          "Paul Erdős"
-        ],
-        "locator": "Erdős, Remarks on some problems in number theory, Section III, printed p. 201, paragraph beginning with the definition of the totient fiber size.",
-        "prior_credit": "Paul Erdős posed the conjecture. OpenAI proved the mathematical theorem. Yao Xu authored and maintained the cited Lean formalization project, with Lean code written with the assistance of AI coding agents."
-      },
       "reading": {
         "en": {
           "statement": "Let $\\varphi$ be Euler’s totient function. For each positive integer $n$, let\n$$g(n)=\\#\\{m\\in\\mathbb{Z}_{>0}:\\varphi(m)=n\\}.$$\nProve or disprove that for every real $\\varepsilon>0$ there are infinitely many positive integers $n$ such that\n$$g(n)>n^{1-\\varepsilon}.$$",
@@ -35,7 +23,43 @@
           "title": "欧拉函数原像数的近线性下界（埃尔德什第 821 题）",
           "value": "该命题刻画欧拉函数原像数下界可从下方逼近指数一，并要求每个固定的指数损失都对应无穷多个函数值。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "ε=0 由严格正性排除。ε=1 及 ε>1 都在范围内。n=0 是唯一额外候选，移除它保留无穷性。空纤维的基数为零，等于阈值的 n 不满足严格界。",
+        "correspondence": {
+          "conclusion": "每个正 ε 对应的严格不等式见证集合无限。实数比较及指数 1−ε 均与双语题面一致。",
+          "correspondence": "c=1−ε 把原文 c<1 和冻结稿 ε>0 双向对应。对每个正 n，两边纤维计数相同。Lean 中 n=0 只影响一个可能的元素，所以双方对每个 ε 的无限性等价。",
+          "definitions": "Nat.totient 是欧拉函数。集合内以 φ(m)=n 刻画纤维。Set.ncard 给出有限纤维的自然数基数，比较时转成实数。",
+          "hypotheses": "外层量化任意实数 ε，并要求 ε>0。原文的 m 和 n 为正整数。Lean 以自然数表达，正 n 的纤维会排除 m=0，n=0 可从无限集合删除。",
+          "reviewer": "site-review-CpFB2_lokFZOgZ6jb2XBHLENIwVpiBhjy5xBTTClzno",
+          "scope": "本题覆盖 Erdős 原文的整个纤维下界猜想。后续移位素数计数猜想另有量词及结论。OpenAI 定理 1.1 提供书面证明，Yao Xu 项目的 Erdos821.erdos_821 形式化同一结论。",
+          "source_statement": "1974 年论文第 III 节印刷第 201 页从定义 g(n) 到“I am certain”一句提出本题。英中冻结题面均陈述对每个正实数 ε，有无穷多个正整数 n 使欧拉函数原像数严格大于 n 的一减 ε 次幂。"
+        },
+        "dependencies": "冻结目标在 Mathlib 中使用 Nat.totient、Set.ncard、Set.Infinite 和实数幂。OpenAI 引理 8.1 与固定 Lean 项目的 Fidelity.Source.totient_fiber_finite 提供有限性依据。另需 φ(0)=0、从无限集合去掉单点仍无限，以及正性与重参数化的基本实数代数。",
+        "domains": "ε 取实数，纤维输入 m 和函数值 n 在原文取正整数。冻结目标使用 ℕ，借助 φ(0)=0 及删除有限单点，得到相同的无限性断言。纤维基数和 n 在比较前转换成实数。",
+        "evidence": {
+          "audit_sha256": "1b130dc8bb585176a5d24b9b761a7a91128dee90555ca5d49f0d0763648e2fdf",
+          "owner_pull_request": 1,
+          "proposal_sha256": "0fdf7ff14e21385c115f60141713d7e2469835de1a5e0b46aa5557dc76abf4a5"
+        },
+        "nonvacuity": "ε=1/2 是允许的实数。取 n=4 时，m=5、8、10、12 都在纤维内，计数至少为 4，大于阈值 2。取 n=3 时，纤维为空。这表明筛选条件既可满足也可失败。",
+        "preparer": "site-publication-6fdfe37fecb44654203d25638a39b5dcc7218cd0",
+        "reviewer": "site-review-CpFB2_lokFZOgZ6jb2XBHLENIwVpiBhjy5xBTTClzno",
+        "source_sha256": "296828f53dd1867157b6258425642660aae41aaf48853124424402b2af290d0f",
+        "target_digest": "8d2292470f91e4c65451d7c1dd17e60e35dd7c56bd6714a280d4aa182a1d584f"
+      },
+      "source": {
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Erdős, Remarks on some problems in number theory, Section III, printed p. 201, paragraph beginning with the definition of the totient fiber size.",
+        "path": "README.md",
+        "prior_credit": "Paul Erdős posed the conjecture. OpenAI proved the mathematical theorem. Yao Xu authored and maintained the cited Lean formalization project, with Lean code written with the assistance of AI coding agents.",
+        "revision": "6fdfe37fecb44654203d25638a39b5dcc7218cd0",
+        "sha256": "296828f53dd1867157b6258425642660aae41aaf48853124424402b2af290d0f"
+      },
+      "state": "ready",
+      "target_digest": "8d2292470f91e4c65451d7c1dd17e60e35dd7c56bd6714a280d4aa182a1d584f"
     }
   }
 }
