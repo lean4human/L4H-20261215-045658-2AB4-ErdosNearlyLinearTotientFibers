@@ -1,3 +1,22 @@
+# Erdős Problem 821 on nearly linear lower bounds for totient fibers
+
+## Original statement
+
+Let $\varphi$ be Euler’s totient function. For each positive integer $n$, let
+$$g(n)=\#\{m\in\mathbb{Z}_{>0}:\varphi(m)=n\}.$$
+Prove or disprove that for every real $\varepsilon>0$ there are infinitely many positive integers $n$ such that
+$$g(n)>n^{1-\varepsilon}.$$
+
+## Source or original work
+
+Paul Erdős, Remarks on some problems in number theory, Math. Balkanica 4 (1974), 197–202. Section III, printed page 201, in the paragraph defining the size of a totient fiber.
+
+## Definitions and assumptions
+
+The inputs $m$ and $n$ are positive integers, and $\varepsilon$ is a positive real number.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
