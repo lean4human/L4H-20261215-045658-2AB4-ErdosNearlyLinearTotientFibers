@@ -15,6 +15,35 @@ Paul Erdős, Remarks on some problems in number theory, Math. Balkanica 4 (1974)
 
 The inputs $m$ and $n$ are positive integers, and $\varepsilon$ is a positive real number.
 
+## Source attribution
+
+Authors: Paul Erdős
+
+Location: Erdős, Remarks on some problems in number theory, Section III, printed p. 201, paragraph beginning with the definition of the totient fiber size.
+
+Paul Erdős posed the conjecture in the cited source. OpenAI proved the entire statement in Theorem 1.1 of its September 2026 paper and supplied a Lean proof of the same theorem.
+
+Previous manuscript commit: `c218c7ea8c0050db7a7aa465bff210f5f0a5093d`
+
+## 中文题名
+
+欧拉函数原像数的近线性下界（埃尔德什第 821 题）
+
+## 中文题面
+
+设 $\varphi$ 为欧拉函数。对每个正整数 $n$，定义
+$$g(n)=\#\{m\in\mathbb{Z}_{>0}:\varphi(m)=n\}.$$
+证明或否证以下猜想。对每个实数 $\varepsilon>0$，有无穷多个正整数 $n$ 满足
+$$g(n)>n^{1-\varepsilon}.$$
+
+## 中文假设
+
+$m$ 和 $n$ 是正整数，$\varepsilon$ 是正实数。
+
+## 中文来源说明
+
+保罗·埃尔德什，《关于数论中若干问题的札记》，Math. Balkanica 4（1974），197–202 页。 第 III 节，印刷第 201 页，定义欧拉函数原像数的段落。
+
 [Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
 
 # Lean4Human Proof Workspace
