@@ -29,9 +29,9 @@ Authors: Paul Erdős
 
 Location: Erdős, Remarks on some problems in number theory, Section III, printed p. 201, paragraph beginning with the definition of the totient fiber size.
 
-Paul Erdős posed the conjecture in the cited source. OpenAI proved the entire statement in Theorem 1.1 of its September 2026 paper and supplied a Lean proof of the same theorem.
+Paul Erdős posed the conjecture. OpenAI proved the mathematical theorem. Yao Xu authored and maintained the cited Lean formalization project, with Lean code written with the assistance of AI coding agents.
 
-Previous manuscript commit: `c218c7ea8c0050db7a7aa465bff210f5f0a5093d`
+Previous manuscript commit: `cc80e6ceb19a20b3223208d1b92a1c5e02fd12a2`
 
 ## 中文题名
 
