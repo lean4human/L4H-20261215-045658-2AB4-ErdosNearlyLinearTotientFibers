@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261215-045658-2AB4-ErdosNearlyLinearTotientFibers",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "8d2292470f91e4c65451d7c1dd17e60e35dd7c56bd6714a280d4aa182a1d584f",
+      "source": {
+        "revision": "c218c7ea8c0050db7a7aa465bff210f5f0a5093d",
+        "path": "README.md",
+        "sha256": "c250f44c73c04e133130cdea2323d639e2f9c834c87fa3096c4ec92e9f62553f",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Erdős, Remarks on some problems in number theory, Section III, printed p. 201, paragraph beginning with the definition of the totient fiber size.",
+        "prior_credit": "Paul Erdős posed the conjecture in the cited source. OpenAI proved the entire statement in Theorem 1.1 of its September 2026 paper and supplied a Lean proof of the same theorem."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $\\varphi$ be Euler’s totient function. For each positive integer $n$, let\n$$g(n)=\\#\\{m\\in\\mathbb{Z}_{>0}:\\varphi(m)=n\\}.$$\nProve or disprove that for every real $\\varepsilon>0$ there are infinitely many positive integers $n$ such that\n$$g(n)>n^{1-\\varepsilon}.$$",
+          "title": "Erdős Problem 821 on nearly linear lower bounds for totient fibers",
+          "value": "The statement captures how close the lower-bound exponent for the largest totient fibers can come to one, with infinitely many totient values for every fixed positive exponent loss."
+        },
+        "zh": {
+          "statement": "设 $\\varphi$ 为欧拉函数。对每个正整数 $n$，定义\n$$g(n)=\\#\\{m\\in\\mathbb{Z}_{>0}:\\varphi(m)=n\\}.$$\n证明或否证以下猜想。对每个实数 $\\varepsilon>0$，有无穷多个正整数 $n$ 满足\n$$g(n)>n^{1-\\varepsilon}.$$",
+          "title": "欧拉函数原像数的近线性下界（埃尔德什第 821 题）",
+          "value": "该命题刻画欧拉函数原像数下界可从下方逼近指数一，并要求每个固定的指数损失都对应无穷多个函数值。"
+        }
+      }
+    }
+  }
 }
