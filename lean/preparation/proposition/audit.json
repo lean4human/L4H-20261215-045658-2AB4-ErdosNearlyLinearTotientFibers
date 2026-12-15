@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "例如 n=3 的纤维为空，计数为零。对 m≥3，约化剩余同 m 的互补配对说明 φ(m) 为偶数。Lean 容许的 n=0 仅在外层无穷性比较中作为一个可能元素处理。",
+      "clause": "fiber-definition",
+      "conclusion": "两边对同一正 n 得到相同的自然数纤维基数。",
+      "definitions": "Nat.totient 对应 φ，集合谓词对应纤维等式，Set.ncard 对应有限纤维中的元素个数。",
+      "dependencies": "若素数幂 p 的 a 次幂恰好整除一个原像 m，则 p−1 和 p 的 a−1 次幂均整除正 n，足以分别限制 p 和 a。固定 Lean 项目的 Fidelity.Source.totient_fiber_finite 给出对应有限性陈述。",
+      "hypotheses": "当 n>0 时，φ(0)=0 使 m=0 自动退出纤维。没有额外的整除性、素性或平滑性假设。",
+      "nonvacuity": "n=4 至少有 m=5、8、10、12 四个原像，纤维定义可以实际应用。",
+      "quantifiers": "对每个正整数 n，枚举所有正整数 m，使 φ(m)=n。",
+      "scope_and_credit": "纤维计数来自 Erdős 在印刷第 201 页给出的 g(n) 定义。定理 1.1 使用相同正整数定义，Yao Xu 项目的 g 是 Lean 中的自然数版本。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "ε=0 排除。ε≥1 对应 c≤0，依然落在原文的 c<1 范围。",
+      "clause": "positive-real-loss",
+      "conclusion": "原文所有低于一的指数均由该量词覆盖，量词顺序与冻结题面相同。",
+      "definitions": "用 c=1−ε 表示原文的下界指数。反向取 ε=1−c。",
+      "dependencies": "所需推导只用有序实数上的减法和严格不等式。",
+      "hypotheses": "ε>0 等价于 c<1。没有固定的最小正损失，也没有对 ε 添加上界。",
+      "nonvacuity": "可取 ε=1/2，此时原文的指数是 1/2。",
+      "quantifiers": "在见证集合的无穷性之前全称量化实数 ε，每个 ε 可有各自的见证集合。",
+      "scope_and_credit": "1974 年原文直接给出普遍的指数范围，1956 年回引说明以第一项移位素数猜想为前提的历史推导。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "等号不计为见证。对 n=1，阈值始终为一，φ(1)=φ(2)=1 给出一个见证。一个见证本身无法满足 Infinite。",
+      "clause": "infinite-strict-bound",
+      "conclusion": "冻结目标要求纤维基数严格大于相同的实幂阈值，且对每个 ε 有无穷多个满足这一比较的值。",
+      "definitions": "底数 n 和纤维的自然数基数均先转为实数。指数是实数 1−ε，集合上的 Infinite 表示无穷多个见证。",
+      "dependencies": "用有限纤维的实际基数、实数幂以及无限集合去掉有限子集的性质。固定上游 Fidelity.Source.statement_iff_theorem_1_1 给出正整数版本的对应。",
+      "hypotheses": "原文的 n>0 相当于从 Lean 见证集合删除可能的 n=0。删除一个元素保留无穷性，包含一个无限子集也保证无穷性。",
+      "nonvacuity": "ε=1/2 和 n=4 满足严格比较，n=3 则因纤维为空而失败。无穷性需要单独证明。",
+      "quantifiers": "对已经固定的每个正 ε，有无穷多个不同的值 n。集合内对 m 的计数以该 n 为参数。",
+      "scope_and_credit": "OpenAI 论文定理 1.1 及第 8 节覆盖整个结论。Yao Xu 的固定项目用 Erdos821.erdos_821 调用 Final.statement 正向证明同一断言。题仓 CI 负责正式验收。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "0fdf7ff14e21385c115f60141713d7e2469835de1a5e0b46aa5557dc76abf4a5",
+  "repository": "lean4human/L4H-20261215-045658-2AB4-ErdosNearlyLinearTotientFibers",
+  "reviewer_operation": "site-review-CpFB2_lokFZOgZ6jb2XBHLENIwVpiBhjy5xBTTClzno",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "原文关于纤维大小的段落先定义 g(n)，指出已有较弱下界，再单独陈述对每个 c<1 的严格下界须无穷多次成立。三个条款合在一起覆盖纤维定义、所有实数指数损失、严格比较和满足条件的正整数值的无穷性。相邻的移位素数猜想是作者另列的充分条件。正值纤维计数相同，移除 n=0 不改变无穷性，故冻结命题及其否定均与原问对应。1974 是所引直接陈述的版本年份。1956 的近一指数是由此前一项移位素数猜想导出的条件性陈述。",
+  "source_digest": "296828f53dd1867157b6258425642660aae41aaf48853124424402b2af290d0f",
+  "target_id": "proposition"
+}
